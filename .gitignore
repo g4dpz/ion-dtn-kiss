@@ -1,0 +1,22 @@
+# Compiled binaries
+cla/ionserialcla
+*.o
+*.dSYM/
+
+# ION runtime data
+/tmp/ion_node_*
+ion.log
+*.sdrlog
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+._*
+
+# Editor
+*.swp
+*.swo
+*~

@@ -1,0 +1,8 @@
+# ION Node B (ipn:2) - Destination/Relay
+1 2 ionconfig
+s
+a contact +1 +7200 2 1 10000
+a contact +1 +7200 1 2 10000
+a range +1 +7200 2 1 30
+m production 1000000
+m consumption 1000000
